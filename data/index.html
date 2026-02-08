@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ESP8266 EC Meter</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <h1>ESP8266 EC Meter</h1>
+
+  <p>Analog reading: <span id="volt">...</span> V</p>
+  <p>EC: <span id="ec">...</span> µS/cm</p>
+  <p>EC@25: <span id="ec25">...</span> µS/cm</p>
+  <p>Temperature: <span id="temp">...</span> °C</p>
+
+  <button id="zero">Set zero (baseline)</button>
+  <h2>EC Calibration</h2>
+
+  <div class="calibration">
+    <h3>Low range</h3>
+    <div><button id="low1">Record low #1 (84)</button></div>
+    <div><button id="low2">Record low #2 (1413)</button></div>
+    <div><button id="low3">Record low #3 (2763)</button></div>
+
+    <h3>High range</h3>
+    <div><button id="high1">Record high #1 (4098)</button></div>
+    <div><button id="high2">Record high #2 (6700)</button></div>
+    <div><button id="high3">Record high #3 (12880)</button></div>
+
+    <button id="calibrate">Calibrate</button>
+    <p id="status"></p>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+
+</html>
